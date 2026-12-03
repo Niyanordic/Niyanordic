@@ -14,7 +14,7 @@
 - 🏢 Part of the **STQA (System Test & Quality Assurance)** team at **[Nordic Semiconductor](https://www.nordicsemi.com/)**
 - ✅ Making sure Nordic's wireless products ship reliable: test planning, execution, automation and release validation
 - 🔭 Working on **wireless connectivity** with the **nRF Connect SDK (NCS)** and **Zephyr RTOS**
-- 📡 Focus areas: **Wi-Fi**, low-power IoT and packet-level debugging with sniffer captures
+- 📡 Focus area: **Wi-Fi**, with packet-level debugging using sniffer captures
 - 🐍 Love automating test and analysis workflows in **Python**
 - 🌱 Always learning: networking protocols, security and embedded performance tuning
 - 💬 Ask me about: nRF70 Series Wi-Fi, Zephyr, Wireshark, embedded C
@@ -42,8 +42,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=niyanordic&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niyanordic&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=niyanordic&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=niyanordic&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -51,11 +51,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=niyanordic&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/0080ff/niyanordic" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=niyanordic&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=niyanordic&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
 </p>
 
 ---
